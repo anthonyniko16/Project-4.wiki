@@ -1,1 +1,0 @@
-Adrain Vega, Ryan Hair, Anthony Mercado
