@@ -135,10 +135,21 @@ The most important safeguard we are looking at is that before our submission to 
 # 2: Cultural Policy
 ## 2.A. Core Values
 
+CerebraTech seeks to be known as a company that puts human dignity at the center of technological innovation. We want to be recognized for developing technology that genuinely improves our clients' lives while respecting their rights and identities. Our core values center on ethical responsibility so that every design decision is made with careful consideration of privacy, consent, and long-term societal impact. We value inclusivity, ensuring that our systems are designed to work effectively for people from diverse backgrounds, regardless of their race, gender, age, or income level, so that access to our technology is not limited to only those with financial privilege.
+
+We also prioritize transparency in how we collect, process, and store sensitive neural data so that users can always understand how their information is being used and have control over it. Collaboration is another of our core values, since we believe that the best solutions for problems that people face come from partnerships between engineers, doctors, patients, and regulators. We also emphasize accountability by holding ourselves responsible for any failures, learning from these failures, and continuously improving.
+
 ## 2.B. Motivation
+
+CerebraTech is driven by our love for the idea that technology can help restore a person’s dignity and agency by allowing them to perform everyday tasks, regain confidence, and reconnect with the world around them. We are motivated by the opportunity to work on innovations that have a clear impact on people and help resolve problems with real-world healthcare solutions. However, we are also guided by the fear of the potential for harm that may come to our users through system failures, security breaches, or misuse of their neural data. We also fear contributing to inequality by allowing only certain groups to benefit from our innovative technologies and also losing public trust, as even a single failure could be detrimental to the confidence in our company and the field of prosthetics.
 
 ## 2.C. Summary
 
+1. Ethical
+1. Innovation
+1. Empowering
+1. Human Potential
+1. Equity
 
 ***
 
@@ -168,13 +179,3 @@ The most important safeguard we are looking at is that before our submission to 
 [5] Zuckerman, D., Jury, N., and Silcox, C. 2018. Diversity in medical device clinical trials: do we know what works for which patients? Milbank Quarterly. 96, 3, 499–529. https://pmc.ncbi.nlm.nih.gov/articles/PMC6131322/
 
 [6] Burwell, S., Sample, M., and Racine, E. 2017. Ethical aspects of brain computer interfaces: a scoping review. BMC Medical Ethics. 18, 60. https://pmc.ncbi.nlm.nih.gov/articles/PMC5680604/
-
-------------------------------------------------------------------------------------------------------------------------------------------
-
-4) Cultural Policy
-- At CerebraTech some core values we would focus on are responsibility, inclusivity, and transparency with everyone. Every decision that we make is supposed to come back to if it actually will serves the patients using the device and not just the people building it. That means designing for the full range of users from the start, not patching in accessibility or fairness after the fact.
-
-------------------------------------------------------------------------------------------------------------------------------------------
-
-5) Ethics Policy
-- Our ethics policy is built around a few things such as data minimization where we only collect what's necessary and anything older than 90 days gets deleted, we never share data with third parties without clear patient consent. The second is algorithmic fairness where our ML model has to perform equally well across demographic groups before our FDA submission. Lastly is the third party accountability where we have external firms that run regular tests and audits which then get reviewed.
