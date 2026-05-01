@@ -156,8 +156,25 @@ CerebraTech is driven by our love for the idea that technology can help restore 
 # 3: Ethics Policy
 ## 3.A. Core Items
 
+To ensure that CerebraTech fulfills its mission of restoring autonomy while maintaining the highest standards of safety and equity, the following core ethical policies have been established:
+
+* **Neural Data Sovereignty and Zero-Trust Privacy:** This policy mandates that all neural signals collected by CerebraTech devices are the exclusive property of the user. To mitigate the risk of a big data breach, our architecture is designed so that persistent machine learning models exist only on the user's local device; central model states are deleted after individual updates.
+
+* **Demographically Stratified Accuracy Mandate:** The model performance across different races, ethnicities, ages, and sexes must remain comparable. This prevents algorithmic bias seen in previous medical technologies, such as pulse oximetry, where lighter skin tones were prioritized in calibration.
+
+* **Informed and Accessible Consent:** Our policy requires the use of a plain-language, interactive mobile interface that explains exactly what data is being collected and allows users to delete or restrict data at any time.
+
+* **Equitable Socioeconomic Deployment:** To keep the product accessible, CerebraTech must maintain partnerships with public hospitals serving low-income and underinsured communities. This is to ensure that the development process includes the people most at risk of being excluded from technological advancement.
+
+* **Non-Commercialization of Biological Signals:** CerebraTech prohibits the sale of anonymized or raw neural data to third parties for commercial gain. Our responsibility is to the patient’s privacy, not to data markets.
+
 ## 3.B. Board
 
+The first board member I have chosen is Dr. Timnit Gebru, a widely recognized computer scientist and the founder of the Distributed AI Research Institute (DAIR). Dr. Gebru is a leading expert in algorithmic bias and data ethics, famously known for her work on “Stochastic Parrots” and her advocacy regarding the risks of large-scale machine learning models. Her presence on the board is ideal because CerebraTech’s functionality relies on adaptive machine learning models that must interpret neural signals across diverse populations. Dr. Gebru’s expertise will ensure that our demographic data collection protocol is monitored to prevent the exclusion of underrepresented groups, such as the racial disparities historically observed in medical devices like pulse oximeters.
+
+The second board member is Dr. Alondra Nelson, Professor at the Institute for Advanced Study and former director of the White House Office of Science and Technology Policy. Dr. Nelson was an architect of “Blueprint for an AI Bill of Rights”, which protects against malicious data practices and discrimination in healthcare and tech.Dr. Nelson’s career is perfectly centered at the intersection of science, technology, and social equality. Her experience in ethics will help ensure that our systems are equitable and that patients will have control over their biological data. This all will ultimately push towards the goal to provide accessible solutions for underserved populations and low-income patients.
+
+The third board member is Palmer Luckey, the founder of Oculus VR and Anduril Industries. His foundational experience in developing the first commercially viable head mounted displays and motion tracking hardware gives him invaluable insight in human to computer interaction. Luckey understands the technical challenges of low-latency signal processing and the hardware-software integration required for bionic prosthetics. His experience in scaling a tech startup from a core idea to an industry leader will provide CerebraTech the guidance needed to transition from clinical trials to a widely accessible consumer product while keeping high-performance, responsive systems.
 
 ***
 
