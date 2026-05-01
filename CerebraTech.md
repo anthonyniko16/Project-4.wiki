@@ -156,17 +156,18 @@ CerebraTech is driven by our love for the idea that technology can help restore 
 # 3: Ethics Policy
 ## 3.A. Core Items
 
-To ensure that CerebraTech fulfills its mission of restoring autonomy while maintaining the highest standards of safety and equity, the following core ethical policies have been established:
+To ensure that CerebraTech fulfills its mission while maintaining the safety standards and ethics, the following policies have been outlined:
 
-* **Neural Data Sovereignty and Zero-Trust Privacy:** This policy mandates that all neural signals collected by CerebraTech devices are the exclusive property of the user. To mitigate the risk of a big data breach, our architecture is designed so that persistent machine learning models exist only on the user's local device; central model states are deleted after individual updates.
+* **Data Privacy:** This policy requires that all data collected by CerebraTech devices are the exclusive property of the user. To mitigate the risk of a data breach, our architecture is designed so that persistent machine learning models exist only on the user's local device. Central model states are deleted after individual updates.
 
-* **Demographically Stratified Accuracy Mandate:** The model performance across different races, ethnicities, ages, and sexes must remain comparable. This prevents algorithmic bias seen in previous medical technologies, such as pulse oximetry, where lighter skin tones were prioritized in calibration.
+* **Demographically Accuracy:** The model performance across different races, ethnicities, ages, and sexes must remain comparable. This prevents algorithmic bias seen in previous medical technologies, like pulse oximetry, where lighter skin tones were prioritized in calibration.
 
-* **Informed and Accessible Consent:** Our policy requires the use of a plain-language, interactive mobile interface that explains exactly what data is being collected and allows users to delete or restrict data at any time.
+* **Informed Consent:** Our policy requires the use of a simple, mobile interface that explains exactly what data is being collected and allows users to delete or restrict data at any time.
 
-* **Equitable Socioeconomic Deployment:** To keep the product accessible, CerebraTech must maintain partnerships with public hospitals serving low-income and underinsured communities. This is to ensure that the development process includes the people most at risk of being excluded from technological advancement.
+* **Equitable Access:** To keep the product accessible, CerebraTech will maintain partnerships with public hospitals serving low-income and underinsured communities. This is to promote the inclusion of people most at risk of being excluded from technological advancement
 
-* **Non-Commercialization of Biological Signals:** CerebraTech prohibits the sale of anonymized or raw neural data to third parties for commercial gain. Our responsibility is to the patient’s privacy, not to data markets.
+* **Commercialization of Data:** CerebraTech will never sell anonymized or raw neural data to third parties for commercial gain. Our responsibility is to the patient’s privacy, not to data markets.
+
 
 ## 3.B. Board
 
