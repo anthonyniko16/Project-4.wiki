@@ -181,6 +181,7 @@ The third board member is Palmer Luckey, the founder of Oculus VR and Anduril In
 
 # 4: YouTube Presentation
 
+[[text](url)](https://youtu.be/nEh71kmtiBM)
 
 ***
 
