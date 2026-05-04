@@ -160,7 +160,7 @@ To ensure that CerebraTech fulfills its mission while maintaining the safety sta
 
 * **Data Privacy:** This policy requires that all data collected by CerebraTech devices are the exclusive property of the user. To mitigate the risk of a data breach, our architecture is designed so that persistent machine learning models exist only on the user's local device. Central model states are deleted after individual updates.
 
-* **Demographically Accuracy:** The model performance across different races, ethnicities, ages, and sexes must remain comparable. This prevents algorithmic bias seen in previous medical technologies, like pulse oximetry, where lighter skin tones were prioritized in calibration.
+* **Demographic Accuracy:** The model performance across different races, ethnicities, ages, and sexes must remain comparable. This prevents algorithmic bias seen in previous medical technologies, like pulse oximetry, where lighter skin tones were prioritized in calibration.
 
 * **Informed Consent:** Our policy requires the use of a simple, mobile interface that explains exactly what data is being collected and allows users to delete or restrict data at any time.
 
